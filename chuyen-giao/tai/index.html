@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tải bộ nhân bản | ĐẠI LÊ AI</title>
+<style>body{font-family:system-ui,sans-serif;background:#F4EFE4;color:#0E3B3A;text-align:center;padding:70px 20px;line-height:1.6}a.n{display:inline-block;background:#FD7800;color:#0E3B3A;font-weight:800;padding:14px 26px;border-radius:10px;text-decoration:none;margin-top:14px}</style></head><body>
+<h1 style="font-size:26px">Bộ nhân bản hệ thống khoá học</h1><p id="m">Đang chuẩn bị tệp…</p><p><a href="/chuyen-giao/">← Về khoá học</a></p>
+<script>(async function(){var m=document.getElementById('m'),t=location.hash.slice(1);
+function hex(b){return [].map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('')}
+function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))}
+if(!/^[0-9a-f]{64}$/.test(t)){m.innerHTML='Đường dẫn tải chưa đúng. Bạn đăng nhập, mở <b>Bài 01</b> của khoá rồi bấm nút tải trong bài.';return}
+try{var ten=hex(await sha('f'+t)).slice(0,24),k=await crypto.subtle.importKey('raw',await sha('k'+t),'AES-GCM',false,['decrypt']);
+var r=await fetch('/video/e/'+ten+'.bin',{cache:'no-store'});if(!r.ok)throw 0;var buf=await r.arrayBuffer();
+var ro=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},k,new Uint8Array(buf,12));
+var u=URL.createObjectURL(new Blob([ro],{type:'application/zip'}));
+m.innerHTML='Tệp đã sẵn sàng.<br><a class="n" id="tai" download="BO-NHAN-BAN-HE-THONG-KHOA-HOC.zip">⬇ Tải về máy</a><br><span style="font-size:14px;color:#4E6461">Giải nén rồi mở tệp BAT-DAU-O-DAY.md</span>';document.getElementById('tai').href=u}
+catch(e){m.innerHTML='Chưa tải được. Bạn mở lại Bài 01 và bấm nút tải, hoặc nhắn Zalo 0972 782 782.'}})();</script></body></html>
