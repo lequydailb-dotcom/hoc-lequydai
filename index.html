@@ -30,7 +30,7 @@ header{background:var(--navy);position:sticky;top:0;z-index:20;box-shadow:0 2px 
 .wrap{max-width:1180px;margin:-60px auto 0;padding:0 20px 60px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 28px rgba(14,59,58,.08)}
-.card .pic{position:relative;background:var(--navy)}
+.card .pic{position:relative;background:var(--navy)}.card.chinh{border:3px solid #FD7800;box-shadow:0 14px 34px rgba(253,120,0,.18)}.card.chinh h3,.card.chinh .t{font-size:1.15em}.cards .ngat{grid-column:1/-1;font-size:20px;color:var(--navy);margin:14px 0 -6px}.card .tagc{position:absolute;right:12px;top:12px;background:#FD7800;color:#fff;font-weight:900;font-size:12.5px;letter-spacing:.06em;border-radius:99px;padding:5px 12px;z-index:2}
 .card .pic img{width:100%;display:block}
 .badge{position:absolute;top:12px;left:12px;font-size:13px;font-weight:800;padding:5px 12px;border-radius:20px}
 .badge.own{background:var(--ok);color:#fff}
@@ -101,8 +101,8 @@ footer img{height:26px;filter:invert(1) brightness(.3);margin-bottom:6px}
 <div class="er" id="pwe"></div><button class="go" id="pwb" type="submit">ĐỔI MẬT KHẨU</button></form></div></div>
 <script>
 const COURSES=[
- {id:'vanhanh',name:'VẬN HÀNH AGENT',meta:'16 bài · Cầm tay chỉ việc',desc:'Dựng đội nhân viên AI tự làm việc cho bạn: cài app NAOSO, giao việc, hẹn giờ, chatbot khách hàng và chạy 24/7 với tên miền riêng.',img:'/img/hero.jpg?v=20261116t',learn:'/van-hanh/',buy:'/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">1.868.000đ</s>868.000đ',total:16,done:'vanhanh-agent-done'},
- {id:'vibe',name:'28 NGÀY VIBE CODING',meta:'28 ngày · Bot CSKH Zalo & Facebook',desc:'Tự làm bot chăm sóc khách hàng tự trả lời trên Zalo và Facebook bằng AI, không cần biết code. Mỗi ngày một bước nhỏ, làm là chạy.',img:'/vibe-coding/img/hero.jpg?v=20261116t',learn:'/vibe-coding/',buy:'/vibe-coding/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">2.868.000đ</s>1.868.000đ',total:19,done:'vibe-coding-done'},
+ {id:'vanhanh',chinh:1,name:'VẬN HÀNH AGENT',meta:'16 bài · Cầm tay chỉ việc',desc:'Dựng đội nhân viên AI tự làm việc cho bạn: cài app NAOSO, giao việc, hẹn giờ, chatbot khách hàng và chạy 24/7 với tên miền riêng.',img:'/img/hero.jpg?v=20261116t',learn:'/van-hanh/',buy:'/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">1.868.000đ</s>868.000đ',total:16,done:'vanhanh-agent-done'},
+ {id:'vibe',chinh:1,name:'28 NGÀY VIBE CODING',meta:'28 ngày · Bot CSKH Zalo & Facebook',desc:'Tự làm bot chăm sóc khách hàng tự trả lời trên Zalo và Facebook bằng AI, không cần biết code. Mỗi ngày một bước nhỏ, làm là chạy.',img:'/vibe-coding/img/hero.jpg?v=20261116t',learn:'/vibe-coding/',buy:'/vibe-coding/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">2.868.000đ</s>1.868.000đ',total:19,done:'vibe-coding-done'},
  {id:'editvideo',name:'EDIT VIDEO TỰ ĐỘNG BẰNG AI',meta:'18 bài · Edit nhanh, đều mỗi ngày',desc:'Từ video quay điện thoại thành video đăng được: cắt, tiếng, phụ đề, tiêu đề, logo, nhanh và đều.',img:'/edit-video/img/hero.jpg?v=20261119',learn:'/edit-video/',buy:'/edit-video/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">1.868.000đ</s>568.000đ',total:18,done:'edit-video-done'},
  {id:'website',name:'WEBSITE BÁN HÀNG TỰ ĐỘNG',meta:'12 bài · Tự xác nhận thanh toán',desc:'Tự làm trang bán có đặt hàng, mã QR thanh toán tự xác nhận và email báo đơn, không cần biết code.',img:'/website-ban-hang/img/hero.jpg?v=20261116t',learn:'/website-ban-hang/',buy:'/website-ban-hang/dang-ky/',price:'<s style="color:#8a8a8a;font-weight:700;font-size:14px;margin-right:6px">2.868.000đ</s>868.000đ',total:12,done:'website-ban-hang-done'},
  {id:'chuyengiao',name:'CHUYỂN GIAO HỆ THỐNG BÁN KHOÁ HỌC TỰ ĐỘNG',meta:'10 bài · Kèm bộ nhân bản tải về',desc:'Nhận nguyên hệ thống bán khoá học tự động mang tên bạn: tải bộ nhân bản, đưa ảnh và thông tin của bạn vào, làm theo 10 bài là có trang học, trang bán và thanh toán QR tự mở khoá.',img:'/chuyen-giao/img/hero.jpg?v=20261130',learn:'/chuyen-giao/',buy:'/chuyen-giao/dang-ky/',price:'2.868.000đ',total:10,done:'chuyen-giao-done'},
@@ -120,9 +120,9 @@ function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt
 function doneCount(k){try{return JSON.parse(localStorage.getItem(k)||'[]').length}catch(e){return 0}}
 function render(){
  const own=ME?ME.courses:[];
- document.getElementById('cards').innerHTML=COURSES.map(c=>{const o=own.indexOf(c.id)>=0;
+ document.getElementById('cards').innerHTML=COURSES.map((c,i)=>{const ng=(i>0&&!c.chinh&&COURSES[i-1].chinh)?'<h3 class="ngat">Các khoá học khác</h3>':'';const o=own.indexOf(c.id)>=0;
   const d=Math.min(doneCount(c.done),c.total),p=Math.round(d/c.total*100);
-  return `<div class="card"><a class="pic" href="${o?c.learn:c.buy}"><img src="${c.img}" alt="${c.name}"><span class="badge ${o?'own':'lock'}">${o?'✓ Đã sở hữu':(c.free?'🎁 Miễn phí':'🔒 Chưa đăng ký')}</span></a>
+  return ng+`<div class="card${c.chinh?' chinh':''}"><a class="pic" href="${o?c.learn:c.buy}"><img src="${c.img}" alt="${c.name}">${c.chinh?'<span class="tagc">KHOÁ CHÍNH</span>':''}<span class="badge ${o?'own':'lock'}">${o?'✓ Đã sở hữu':(c.free?'🎁 Miễn phí':'🔒 Chưa đăng ký')}</span></a>
   <div class="bd"><h2>${c.name}</h2><div class="meta">${c.meta}</div><p>${c.desc}</p>
   ${o?`<div class="prog"><i style="width:${p}%"></i></div><div class="link">Đã học ${d}/${c.total} bài</div><div class="act"><a class="btn go" href="${c.learn}">${d?'HỌC TIẾP':'VÀO HỌC'} →</a></div>`
      :`<div class="act"><a class="btn" href="${c.buy}">${c.free?'NHẬN KHOÁ TẶNG':'ĐĂNG KÝ KHOÁ HỌC'}</a><span class="price">${c.price}</span></div>${ME?'':`<div class="link" style="margin-top:10px">Đã mua? <a href="#lf" onclick="document.getElementById('lf').email.focus()">Đăng nhập để vào học</a></div>`}`}
